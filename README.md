@@ -2,6 +2,8 @@
 
 This repository contains the code to reproduce the figures from our paper on motivated reasoning and belief dynamics.
 
+This code was written with the assistance of Claude Code and Cursor. The author takes full responsibility for any errors.
+
 ## Requirements
 
 - Python>=3.8
