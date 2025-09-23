@@ -1,6 +1,12 @@
-# Belief Trajectory Optimization
+# Motivated Variational Belief Updating
 
-This repository contains the code to reproduce the figures from our paper on motivated reasoning and belief dynamics.
+This repository contains the code to reproduce the figures from the following paper on motivated reasoning and belief dynamics:
+
+Hyland, D., & Albarracin, M. (2025). On the Variational Costs of Changing Our Minds.
+
+Which can be found at the following arXiv link:
+
+https://arxiv.org/abs/2509.17957
 
 This code was written with the assistance of Claude Code and Cursor. The author takes full responsibility for any errors.
 
@@ -66,3 +72,4 @@ Shows how agents with different desired beliefs but the same prior can polarize 
 
 ### 4. Evidence Strength Landscapes
 Visualizes the objective function and belief landscapes across the parameter space for different evidence strengths.
+
